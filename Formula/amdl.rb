@@ -1,30 +1,30 @@
-# Generated for v2.6.5 by deploy/packaging/render.mjs; edit
+# Generated for v2.6.6 by deploy/packaging/render.mjs; edit
 # deploy/packaging/amdl.rb.tmpl in AMDL-Web/apple-music-downloader instead.
 class Amdl < Formula
   desc "Apple Music downloader: CLI, MCP server and local backend"
   homepage "https://github.com/AMDL-Web/apple-music-downloader"
-  version "2.6.5"
+  version "2.6.6"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/AMDL-Web/apple-music-downloader/releases/download/v2.6.5/amdl_v2.6.5_darwin_arm64.tar.gz"
-      sha256 "de2e4d8bf379a4e56e1ab12209b74306e4ceddff23f9e2961815d1cb04bd8c09"
+      url "https://github.com/AMDL-Web/apple-music-downloader/releases/download/v2.6.6/amdl_v2.6.6_darwin_arm64.tar.gz"
+      sha256 "a8abbfb704b29609cd8c5584d265c807a48aa09f2140421ef2bb09c7d5db0c36"
     end
     on_intel do
-      url "https://github.com/AMDL-Web/apple-music-downloader/releases/download/v2.6.5/amdl_v2.6.5_darwin_amd64.tar.gz"
-      sha256 "98e09261c88d230435321459ddf51d42ccc495a24d5ae1c0d066b6e1d467a97a"
+      url "https://github.com/AMDL-Web/apple-music-downloader/releases/download/v2.6.6/amdl_v2.6.6_darwin_amd64.tar.gz"
+      sha256 "15caeb1dcc6ecb545086b82566dd8640edb55f391e5d1a5b0598fa3d7608814c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/AMDL-Web/apple-music-downloader/releases/download/v2.6.5/amdl_v2.6.5_linux_arm64.tar.gz"
-      sha256 "6c825dbb947b9c49835d0867148f78765c32f2639086d2b8d9363528d19d0d28"
+      url "https://github.com/AMDL-Web/apple-music-downloader/releases/download/v2.6.6/amdl_v2.6.6_linux_arm64.tar.gz"
+      sha256 "06fb53a583c6571eed78e72570665dde1801bc1944e4ef5ab8969abc5eb9711b"
     end
     on_intel do
-      url "https://github.com/AMDL-Web/apple-music-downloader/releases/download/v2.6.5/amdl_v2.6.5_linux_amd64.tar.gz"
-      sha256 "b20250c91fe60c0bb5136d2421181288b92c4e9aac7d2f280798bc2d24a406d7"
+      url "https://github.com/AMDL-Web/apple-music-downloader/releases/download/v2.6.6/amdl_v2.6.6_linux_amd64.tar.gz"
+      sha256 "855913893f2244889b5235c3da72a7a2e8e563fd28a22cddad672010f289e851"
     end
   end
 
@@ -43,6 +43,6 @@ class Amdl < Formula
   test do
     # A refused server address keeps amdl version from looking for one.
     ENV["AMDL_URL"] = "http://127.0.0.1:1"
-    assert_match "\"version\":\"v2.6.5\"", shell_output("#{bin}/amdl version --fields client")
+    assert_match "\"version\":\"v2.6.6\"", shell_output("#{bin}/amdl version --fields client")
   end
 end
